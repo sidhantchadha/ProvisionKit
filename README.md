@@ -71,6 +71,8 @@ macOS 13+ or iOS 16+, Swift 5.9+. No third-party dependencies.
 swift test
 ```
 
+Or open `ProvisionKit.xcodeproj` in Xcode; the project and the Swift package share the same Sources and Tests folders.
+
 Tests build synthetic profiles (a real plist wrapped in junk bytes, the
 same shape as the signed original) and cover parsing, entitlement
 accessors, boolean-versus-number handling, the classification matrix,
